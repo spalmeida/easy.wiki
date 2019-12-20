@@ -1,1 +1,0 @@
-Easy é um miniframework para facilitar a vida do desenvolvedor na criação de novos projetos, como ele não é uma ferramenta "ampla" ele foca na inicialização rápida de um projeto já se integrando com o banco de dados e manipulação do mesmo de forma simples.
